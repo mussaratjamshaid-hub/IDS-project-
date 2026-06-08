@@ -1,0 +1,10 @@
+# requirements.txt for Bank Loan Prediction System
+flask
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pickle-mixin
+werkzeug
+bootstrap-flask
